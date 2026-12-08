@@ -23,9 +23,6 @@ export function Cta() {
                 Start a conversation <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="ghost" size="lg">
-              <a href="mailto:caleblamro@gmail.com">caleblamro@gmail.com</a>
-            </Button>
           </div>
         </div>
       </div>
