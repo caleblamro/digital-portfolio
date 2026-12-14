@@ -4,31 +4,23 @@ import {
   FileText,
   Github,
   Linkedin,
-  Mail,
 } from "lucide-react";
 
 import { PageHero } from "@/components/page-hero";
 import { Button } from "@/components/ui/button";
-import { CopyEmailButton } from "@/components/copy-email-button";
 
-const EMAIL = "caleblamro@gmail.com";
+const LINKEDIN = "https://www.linkedin.com/in/caleb-lamoreaux/";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Email is the fastest channel.",
+  description: "LinkedIn is the fastest channel.",
 };
 
 const secondary = [
   {
-    icon: Linkedin,
-    label: "LinkedIn",
-    value: "caleb-lamoreaux",
-    href: "https://www.linkedin.com/in/caleb-lamoreaux/",
-  },
-  {
     icon: Github,
     label: "GitHub",
-    value: "caleblamro",
+    value: "View profile",
     href: "https://github.com/caleblamro",
   },
   {
@@ -45,12 +37,12 @@ export default function ContactPage() {
       <PageHero
         eyebrow="/ contact"
         title="Let's build something."
-        description="Greenfield product, stuck migration, AI integration — email me."
+        description="Greenfield product, stuck migration, AI integration — message me."
       />
 
       <section className="py-20">
         <div className="container max-w-4xl">
-          {/* Email focal point */}
+          {/* Primary channel */}
           <div className="relative overflow-hidden rounded-3xl border border-accent/40 bg-card p-10 shadow-[0_30px_80px_-40px_hsl(var(--accent)/0.45)] md:p-14">
             <div className="absolute inset-0 -z-10 grid-pattern opacity-[0.08]" />
             <div className="pointer-events-none absolute -right-32 -top-32 -z-10 h-80 w-80 rounded-full bg-accent/20 blur-3xl" />
@@ -67,10 +59,12 @@ export default function ContactPage() {
             </div>
 
             <a
-              href={`mailto:${EMAIL}`}
+              href={LINKEDIN}
+              target="_blank"
+              rel="noreferrer"
               className="mt-6 block font-display text-3xl font-bold tracking-tight transition-colors hover:text-accent sm:text-4xl md:text-5xl lg:text-6xl"
             >
-              {EMAIL}
+              Message me on LinkedIn
             </a>
 
             <p className="mt-5 max-w-xl text-muted-foreground">
@@ -80,16 +74,15 @@ export default function ContactPage() {
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg">
-                <a href={`mailto:${EMAIL}`}>
-                  <Mail className="h-4 w-4" /> Send email
+                <a href={LINKEDIN} target="_blank" rel="noreferrer">
+                  <Linkedin className="h-4 w-4" /> Open LinkedIn
                 </a>
               </Button>
-              <CopyEmailButton email={EMAIL} />
             </div>
           </div>
 
           {/* Secondary channels */}
-          <div className="mt-6 grid gap-3 sm:grid-cols-3">
+          <div className="mt-6 grid gap-3 sm:grid-cols-2">
             {secondary.map((c) => {
               const Icon = c.icon;
               const external = c.href.startsWith("http");

@@ -128,7 +128,7 @@ export function Hero() {
             <span className="block text-foreground">Caleb</span>
             <span className="block">
               <span className="font-serif italic font-normal text-accent">
-                Lamoreaux
+                Engineer
               </span>
               <span className="text-foreground/30">.</span>
             </span>
