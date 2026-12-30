@@ -1,6 +1,6 @@
-# Caleb Lamoreaux — Digital Portfolio
+# Digital Portfolio
 
-Personal portfolio site for Caleb Lamoreaux. Built with Next.js 15, shadcn/ui, Tailwind CSS, and Framer Motion.
+Personal portfolio site. Built with Next.js 15, shadcn/ui, Tailwind CSS, and Framer Motion.
 
 ## Quick start
 

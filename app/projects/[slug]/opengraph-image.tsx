@@ -4,7 +4,7 @@ import path from "node:path";
 
 import { getProject, projects } from "@/lib/projects";
 
-export const alt = "Project preview — Caleb Lamoreaux";
+export const alt = "Project preview — Caleb";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

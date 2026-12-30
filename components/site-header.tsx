@@ -66,7 +66,7 @@ export function SiteHeader() {
           >
             <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-md bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-105">
               <span className="font-display text-sm font-bold tracking-tight">
-                CL
+                C
               </span>
               <span
                 aria-hidden
@@ -75,7 +75,7 @@ export function SiteHeader() {
             </span>
             <div className="hidden flex-col leading-none sm:flex">
               <span className="font-display text-sm font-semibold tracking-tight">
-                Caleb Lamoreaux
+                Caleb
               </span>
               <span className="mt-1 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.22em] text-muted-foreground">
                 <span className="relative flex h-1.5 w-1.5">

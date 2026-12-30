@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 export const alt =
-  "Caleb Lamoreaux — Full-stack engineer & founder of Saguaro Technology";
+  "Caleb — Full-stack engineer & founder of Saguaro Technology";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -162,7 +162,7 @@ export default async function OpengraphImage() {
                 display: "flex",
               }}
             >
-              Lamoreaux
+              Engineer
             </div>
             <div
               style={{

@@ -20,13 +20,12 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL("https://caleblamoreaux.com"),
   title: {
-    default: "Caleb Lamoreaux — Full-Stack Engineer & Founder",
-    template: "%s — Caleb Lamoreaux",
+    default: "Caleb — Full-Stack Engineer & Founder",
+    template: "%s — Caleb",
   },
   description:
     "Full-stack engineer, founder of Saguaro Technology, and lead engineer at On Q Property Management. I ship AI-first products and modern web platforms end-to-end.",
   keywords: [
-    "Caleb Lamoreaux",
     "Saguaro Technology",
     "Triforce Software",
     "On Q Property Management",
@@ -38,20 +37,20 @@ export const metadata: Metadata = {
     "Forge",
     "Brink",
   ],
-  authors: [{ name: "Caleb Lamoreaux" }],
-  creator: "Caleb Lamoreaux",
+  authors: [{ name: "Caleb" }],
+  creator: "Caleb",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://caleblamoreaux.com",
-    siteName: "Caleb Lamoreaux",
-    title: "Caleb Lamoreaux — Full-Stack Engineer & Founder",
+    siteName: "Caleb",
+    title: "Caleb — Full-Stack Engineer & Founder",
     description:
       "Full-stack engineer, founder of Saguaro Technology, and lead engineer at On Q Property Management.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Caleb Lamoreaux — Full-Stack Engineer & Founder",
+    title: "Caleb — Full-Stack Engineer & Founder",
     description:
       "Full-stack engineer, founder of Saguaro Technology, and lead engineer at On Q Property Management.",
   },
